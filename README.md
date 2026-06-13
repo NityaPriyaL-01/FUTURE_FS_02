@@ -167,9 +167,6 @@ curl -X POST http://localhost:5000/api/leads/<lead-id>/notes \
   -d '{"text":"Followed up with client - positive response"}'
 ```
 
-## Screenshots
-
-*(Add screenshots here for your portfolio)*
 
 ## Future Enhancements
 
